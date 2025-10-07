@@ -1,0 +1,9 @@
+:host {
+  transition: width 0.3s ease;
+}
+
+.hidden {
+  opacity: 0;
+  width: 0;
+  overflow: hidden;
+}

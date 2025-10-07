@@ -1,0 +1,45 @@
+<div class="w-full bg-white shadow-sm px-6 py-3 flex items-center justify-between">
+  <div class="flex items-center gap-3">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Placeholder_view_vector.svg" alt="Nexus logo" class="w-6 h-6">
+    <span class="text-xl font-semibold text-sky-700">Nexus</span>
+  </div>
+  <div class="flex-1 flex justify-center mx-6">
+    <div class="relative w-full max-w-md">
+      <input
+        type="text"
+        placeholder="Search"
+        class="w-full border rounded-full py-2 pl-10 pr-10 text-gray-600 focus:outline-none focus:ring-2 focus:ring-sky-500"
+      />
+      <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-gray-400"></i>
+      <span class="absolute right-3 top-2 text-gray-400 text-sm">⌘ + F</span>
+    </div>
+  </div>
+
+  <div class="flex items-center gap-4">
+    <i class="fa-solid fa-gift  text-gray-600 hover:text-sky-600 cursor-pointer"></i>
+    <i class="fa-regular fa-bell text-gray-600 hover:text-sky-600 cursor-pointer"></i>
+    <i class="fa-solid fa-plus text-gray-600 hover:text-sky-600 cursor-pointer"></i>
+
+    <div class="flex items-center gap-2 border-l pl-4">
+      <img src="https://cdn2.steamgriddb.com/icon/602d1305678a8d5fdb372271e980da6a/32/256x256.png" alt="profile" class="w-8 h-8 rounded-full">
+      <div class="flex flex-col leading-tight">
+        <span class="text-gray-800 text-sm font-medium">EL CABALLERITO</span>
+        <span class="text-gray-400 text-xs">Mata dioses</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="bg-slate-100 overflow-y-scroll w-screen text-slate-300 selection:bg-blue-600 selection:text-white">
+    <div class="flex flex-col relative w-screen">
+        <app-side-menu></app-side-menu>
+
+        <div class="ml-[220px] px-4 flex flex-col flex-1 h-full text-slate-800">
+            <router-outlet></router-outlet>
+        </div>
+    </div>
+</div>
+
